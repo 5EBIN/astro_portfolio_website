@@ -16,7 +16,7 @@ lede: "AI writes the code. A compliance harness decides what counts as checked, 
 facts:
   What: "AI software pipeline for regulated teams (banks, government)"
   Core idea: "Compliance harness, a term I coined for AI-built software"
-  Frameworks: "UAE PDPL, SAMA CSF, Saudi NCA ECC-2:2024, ISO/IEC 27001:2022, GCC baseline"
+  Codebase checks: "UAE PDPL, SAMA CSF, Saudi NCA ECC-2:2024, ISO/IEC 27001:2022, GCC baseline, turned into automated checks"
   Human control: "Plan approval always; security-sensitive changes always go to a person"
   Evidence: "Hash-chained audit trail and a manifest of every file"
   Stack: "FastAPI, PostgreSQL, Redis, Next.js, TypeScript"
@@ -35,7 +35,7 @@ OrchideAI is an independent project I'm building: an AI software pipeline for re
 
 While building OrchideAI I coined the term **compliance harness** for the layer that governs what the AI is allowed to ship. It puts code, not the model, in charge of what counts as checked, what counts as passed and who has to agree. In OrchideAI it works in seven layers:
 
-1. **Rules come first.** The selected frameworks shape the plan and every build instruction.
+1. **Rules come first.** Frameworks such as UAE PDPL, SAMA CSF, NCA ECC and ISO/IEC 27001 are turned into checks that run against the codebase, and they shape the plan and every build instruction.
 2. **Each endpoint gets obligations** by what it does, such as payments or personal data, and an endpoint with no label gets the strictest set.
 3. **Every file is checked as it is written**, and a file that was never checked is marked unchecked and checked again.
 4. **Results never round up.** A pass needs evidence down to the file and line, and a rule with no detector is shown as not evaluated, never green.

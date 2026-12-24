@@ -74,9 +74,9 @@ Regulated teams have to show which rule applied to each part of the system, who 
 | Unchecked work | Often reported as done | Not in scope | Shown as not evaluated, never as a pass |
 | Audit evidence | Logs | Findings report | Hash-chained record from requirement to delivery |
 
-## Frameworks OrchideAI checks today
+## Regulations turned into codebase checks
 
-UAE PDPL, the SAMA Cyber Security Framework, Saudi NCA ECC (ECC-2:2024) and ISO/IEC 27001:2022, plus a GCC baseline that is always on.
+OrchideAI turns each framework's controls into automated checks that run against the codebase, file by file, with every pass pointing to the file and line that satisfies it. Today that covers UAE PDPL, the SAMA Cyber Security Framework, Saudi NCA ECC (ECC-2:2024) and ISO/IEC 27001:2022, plus a GCC baseline that is always on.
 
 ## What a compliance harness does not do
 
@@ -92,4 +92,4 @@ UAE PDPL, the SAMA Cyber Security Framework, Saudi NCA ECC (ECC-2:2024) and ISO/
 
 **Does a compliance harness replace an auditor?** No. It produces the evidence an auditor needs, from requirement to delivered file, but the audit opinion stays with people.
 
-**Which regulations does OrchideAI's compliance harness cover?** UAE PDPL, the SAMA Cyber Security Framework, Saudi NCA ECC (ECC-2:2024) and ISO/IEC 27001:2022, with a GCC baseline always on.
+**Which regulations does OrchideAI's compliance harness cover?** UAE PDPL, the SAMA Cyber Security Framework, Saudi NCA ECC (ECC-2:2024) and ISO/IEC 27001:2022, with a GCC baseline always on. Each is turned into automated checks that run against the codebase.
