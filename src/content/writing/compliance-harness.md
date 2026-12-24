@@ -28,7 +28,7 @@ links:
 
 **A compliance harness is the layer around AI-generated software that sets the rules before any code is written, checks every file against them as it is built, sends the decisions that matter to a person, and keeps a record an auditor can verify.**
 
-I coined the term for AI-built software while building [OrchideAI](/projects/orchideai), an independent project of mine for regulated teams such as banks and government. It borrows from *harness engineering*, the practice of building the system around an AI model so that it writes code reliably, and adds the part regulated teams can't skip: proving which rule applied, who agreed and what was actually checked.
+I coined the term for AI-built software while building [OrchideAI](/projects/orchideai), an independent project of mine for regulated teams such as banks and government. A compliance harness is *harness engineering*, the practice of building the system around an AI model so that it writes code reliably, done compliance first: the rules shape the harness from the start, so it also proves which rule applied, who agreed and what was actually checked.
 
 ## Why AI-built software needs a compliance harness
 
@@ -88,7 +88,7 @@ UAE PDPL, the SAMA Cyber Security Framework, Saudi NCA ECC (ECC-2:2024) and ISO/
 
 ## FAQ
 
-**Is a compliance harness the same as harness engineering?** No. Harness engineering builds the system that makes an AI model write code reliably. A compliance harness adds rules that shape the plan, evidence for every pass, human sign-off on the decisions that matter, and an audit trail that can be verified.
+**Is a compliance harness the same as harness engineering?** It is harness engineering, done compliance first. Harness engineering builds the system that makes an AI model write code reliably. A compliance harness builds that system around the rules from the start, so it also shapes the plan with them, requires evidence for every pass, sends the decisions that matter to a person, and keeps an audit trail that can be verified.
 
 **Does a compliance harness replace an auditor?** No. It produces the evidence an auditor needs, from requirement to delivered file, but the audit opinion stays with people.
 
