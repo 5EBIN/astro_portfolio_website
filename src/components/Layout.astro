@@ -1,5 +1,6 @@
 ---
 import Seo from './Seo.astro';
+import Analytics from '@vercel/analytics/astro';
 import '../styles/global.css';
 
 interface Props {
@@ -22,6 +23,7 @@ const { title, description, canonical, ogType, ogImage, here } = Astro.props;
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;450;500&display=swap" />
   <Seo title={title} description={description} canonical={canonical} ogType={ogType} ogImage={ogImage} />
+  <Analytics />
   <slot name="head" />
 </head>
 <body>
