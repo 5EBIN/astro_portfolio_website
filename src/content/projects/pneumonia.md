@@ -45,3 +45,5 @@ Class imbalance in the dataset is handled with weighted training rather than res
 ## The honest caveat
 
 Precision at 95% with recall at 86% means the model misses roughly one in seven positive cases. In a screening context that ratio is the wrong way round: a missed pneumonia costs more than a false alarm, and the threshold should be moved before anyone treats this as decision support. The metrics above are reported at the default threshold, not a clinically chosen one.
+
+*A student research project, not a medical device and not for clinical use.*

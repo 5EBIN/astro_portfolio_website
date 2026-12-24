@@ -77,7 +77,10 @@ export async function renderOgPng({ eyebrow, title, subtitle, stats }: OgImagePr
               borderBottom: `1px solid ${RULE}`,
             },
             children: [
-              { type: 'div', props: { style: { fontFamily: 'Newsreader', fontWeight: 500, fontSize: '30px', color: INK }, children: 'Sebin Shaiju' } },
+              { type: 'div', props: { style: { display: 'flex', alignItems: 'center', gap: '14px' }, children: [
+                { type: 'div', props: { style: { width: '44px', height: '44px', borderRadius: '22px', background: '#00594F', color: '#F4F1E8', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'Newsreader', fontWeight: 500, fontSize: '28px' }, children: 'S' } },
+                { type: 'div', props: { style: { fontFamily: 'Newsreader', fontWeight: 500, fontSize: '30px', color: INK }, children: 'Sebin Shaiju' } },
+              ] } },
               { type: 'div', props: { style: { fontFamily: 'IBM Plex Sans', fontSize: '20px', color: SOFT }, children: 'sebinshaiju.com' } },
             ],
           },
