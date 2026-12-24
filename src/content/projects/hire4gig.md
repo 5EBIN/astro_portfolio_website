@@ -4,17 +4,17 @@ slug: "hire4gig"
 year: 2026
 order: 1
 tags: ["ml", "research"]
-flag: "patent filed"
+flag: "patent pending"
 metric: "82% ↓ cost"
 summary: "Income guarantees for gig workers that adapt every three minutes, matched against orders with a fairness-aware cost function."
 stack: ["Python", "Gaussian process regression", "Hungarian algorithm"]
 hasPage: true
 featured: true
 seoTitle: "HIRE4GIG: adaptive income guarantees · Sebin Shaiju"
-seoDescription: "A gig-worker guarantee engine using EMA-smoothed Gaussian process regression and fairness-weighted Hungarian matching. 82% lower handout cost, Gini 0.11, 38ms per window. Patent filed."
+seoDescription: "A gig-worker guarantee engine using EMA-smoothed Gaussian process regression and fairness-weighted Hungarian matching. 82% lower handout cost, Gini 0.11, 38ms per window. Patent pending."
 lede: "A guarantee engine that re-estimates what each worker can realistically earn every three minutes, then matches orders to workers with a cost function that prices fairness in directly."
 facts:
-  Status: "Patent application filed, VIT IDF Form B"
+  Status: "Patent pending, filed through VIT"
   Algorithm: "EMA-GPR hybrid, α = 0.2"
   Matching: "Hungarian, fairness-weighted cost"
   Complexity: "O(k³m), adaptive k"
