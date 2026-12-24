@@ -1,5 +1,5 @@
 ---
-title: "Orchide"
+title: "OrchideAI"
 slug: "orchideai"
 year: 2026
 order: 0.2
@@ -10,8 +10,8 @@ summary: "An AI software pipeline for regulated teams such as banks and governme
 stack: ["Python", "FastAPI", "PostgreSQL", "Redis", "Next.js", "TypeScript"]
 hasPage: true
 featured: true
-seoTitle: "Orchide: an AI software pipeline with a compliance harness · Sebin Shaiju"
-seoDescription: "Orchide builds software with AI for regulated teams. Its compliance harness sets the rules before code is written, checks every file, routes key decisions to people and produces a hash-chained, auditor-verifiable record. UAE PDPL, SAMA CSF, NCA ECC, ISO/IEC 27001."
+seoTitle: "OrchideAI: an AI software pipeline with a compliance harness · Sebin Shaiju"
+seoDescription: "OrchideAI builds software with AI for regulated teams. Its compliance harness sets the rules before code is written, checks every file, routes key decisions to people and produces a hash-chained, auditor-verifiable record. UAE PDPL, SAMA CSF, NCA ECC, ISO/IEC 27001."
 lede: "AI writes the code. A compliance harness decides what counts as checked, what counts as passed and who has to agree, and keeps the proof."
 facts:
   What: "AI software pipeline for regulated teams (banks, government)"
@@ -29,11 +29,11 @@ links:
 
 ## What it is
 
-Orchide is an independent project I'm building: an AI software pipeline for regulated teams such as banks and government. AI coding tools are fast, but they will report success on unfinished or unsafe code, and regulated teams have to prove which rule applied, who approved each change and what was actually checked.
+OrchideAI is an independent project I'm building: an AI software pipeline for regulated teams such as banks and government. AI coding tools are fast, but they will report success on unfinished or unsafe code, and regulated teams have to prove which rule applied, who approved each change and what was actually checked.
 
 ## The compliance harness
 
-While building Orchide I coined the term **compliance harness** for the layer that governs what the AI is allowed to ship. It puts code, not the model, in charge of what counts as checked, what counts as passed and who has to agree. In Orchide it works in seven layers:
+While building OrchideAI I coined the term **compliance harness** for the layer that governs what the AI is allowed to ship. It puts code, not the model, in charge of what counts as checked, what counts as passed and who has to agree. In OrchideAI it works in seven layers:
 
 1. **Rules come first.** The selected frameworks shape the plan and every build instruction.
 2. **Each endpoint gets obligations** by what it does, such as payments or personal data, and an endpoint with no label gets the strictest set.
@@ -47,4 +47,4 @@ The result is software an auditor can trace from requirement to delivery. The fu
 
 ## Built to keep running
 
-Long AI pipelines have to survive restarts, retries and more than one worker. My two posts, *I almost fixed the exact thing keeping my agent alive* and *Two copies of my agent woke up owning the same task*, came out of making Orchide's pipeline reliable.
+Long AI pipelines have to survive restarts, retries and more than one worker. My two posts, *I almost fixed the exact thing keeping my agent alive* and *Two copies of my agent woke up owning the same task*, came out of making OrchideAI's pipeline reliable.

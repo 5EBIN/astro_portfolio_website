@@ -4,11 +4,11 @@ slug: "compliance-harness"
 date: 2026-12-25
 readingTime: "6 min"
 tags: ["compliance harness", "AI-generated code", "regulated software", "agents"]
-summary: "A compliance harness is the layer around AI-generated software that sets the rules before any code is written, checks every file against them as it is built, sends the decisions that matter to a person, and keeps a record an auditor can verify. Here are the seven layers I built in Orchide."
+summary: "A compliance harness is the layer around AI-generated software that sets the rules before any code is written, checks every file against them as it is built, sends the decisions that matter to a person, and keeps a record an auditor can verify. Here are the seven layers I built in OrchideAI."
 seoTitle: "What is a compliance harness? AI-generated code for regulated teams"
 seoDescription: "A compliance harness sets the rules before AI writes code, checks every file as it is built, routes key decisions to a person and keeps an auditor-verifiable record. The seven layers, the evidence package and how it differs from agent harnesses and security scanners."
 links:
-  - label: "Orchide"
+  - label: "OrchideAI"
     url: "https://www.orchideai.com"
   - label: "OrchideAI project page"
     url: "/projects/orchideai"
@@ -22,13 +22,13 @@ links:
   "description": "The layer around AI-generated software that sets the rules before any code is written, checks every file against them as it is built, sends the decisions that matter to a person, and keeps a record an auditor can verify.",
   "url": "https://sebinshaiju.com/writing/compliance-harness",
   "inDefinedTermSet": { "@type": "DefinedTermSet", "name": "Sebin Shaiju glossary" },
-  "subjectOf": { "@type": "SoftwareApplication", "name": "Orchide", "url": "https://www.orchideai.com" }
+  "subjectOf": { "@type": "SoftwareApplication", "name": "OrchideAI", "url": "https://www.orchideai.com" }
 }
 </script>
 
 **A compliance harness is the layer around AI-generated software that sets the rules before any code is written, checks every file against them as it is built, sends the decisions that matter to a person, and keeps a record an auditor can verify.**
 
-I coined the term for AI-built software while building [Orchide](/projects/orchideai), an independent project of mine for regulated teams such as banks and government. It borrows from *harness engineering*, the practice of building the system around an AI model so that it writes code reliably, and adds the part regulated teams can't skip: proving which rule applied, who agreed and what was actually checked.
+I coined the term for AI-built software while building [OrchideAI](/projects/orchideai), an independent project of mine for regulated teams such as banks and government. It borrows from *harness engineering*, the practice of building the system around an AI model so that it writes code reliably, and adds the part regulated teams can't skip: proving which rule applied, who agreed and what was actually checked.
 
 ## Why AI-built software needs a compliance harness
 
@@ -74,7 +74,7 @@ Regulated teams have to show which rule applied to each part of the system, who 
 | Unchecked work | Often reported as done | Not in scope | Shown as not evaluated, never as a pass |
 | Audit evidence | Logs | Findings report | Hash-chained record from requirement to delivery |
 
-## Frameworks Orchide checks today
+## Frameworks OrchideAI checks today
 
 UAE PDPL, the SAMA Cyber Security Framework, Saudi NCA ECC (ECC-2:2024) and ISO/IEC 27001:2022, plus a GCC baseline that is always on.
 
@@ -92,4 +92,4 @@ UAE PDPL, the SAMA Cyber Security Framework, Saudi NCA ECC (ECC-2:2024) and ISO/
 
 **Does a compliance harness replace an auditor?** No. It produces the evidence an auditor needs, from requirement to delivered file, but the audit opinion stays with people.
 
-**Which regulations does Orchide's compliance harness cover?** UAE PDPL, the SAMA Cyber Security Framework, Saudi NCA ECC (ECC-2:2024) and ISO/IEC 27001:2022, with a GCC baseline always on.
+**Which regulations does OrchideAI's compliance harness cover?** UAE PDPL, the SAMA Cyber Security Framework, Saudi NCA ECC (ECC-2:2024) and ISO/IEC 27001:2022, with a GCC baseline always on.
