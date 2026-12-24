@@ -1,42 +1,50 @@
 ---
-title: "OrchideAI"
+title: "Orchide"
 slug: "orchideai"
 year: 2026
 order: 0.2
 tags: ["agents", "fullstack"]
-flag: "live"
-metric: "human-approved"
-summary: "A governed multi-agent AI platform. Agents plan and carry out project work as multi-step workflows, and a person approves every change before it's applied."
+flag: "compliance harness"
+metric: "7 layers"
+summary: "An AI software pipeline for regulated teams such as banks and government, built around a compliance harness: rules shape the plan, every file is checked as it is written, people sign off on what matters, and the record can be verified."
 stack: ["Python", "FastAPI", "PostgreSQL", "Redis", "Next.js", "TypeScript"]
 hasPage: true
 featured: true
-seoTitle: "OrchideAI: a governed multi-agent AI platform · Sebin Shaiju"
-seoDescription: "A multi-agent AI platform where agents plan and carry out project work and a person approves every change: reliable background jobs, an audit trail, role-based access and compliance checks with PDF reports."
-lede: "AI agents that do real project work, built so that nothing changes without a person saying yes, and nothing is lost when a server restarts."
+seoTitle: "Orchide: an AI software pipeline with a compliance harness · Sebin Shaiju"
+seoDescription: "Orchide builds software with AI for regulated teams. Its compliance harness sets the rules before code is written, checks every file, routes key decisions to people and produces a hash-chained, auditor-verifiable record. UAE PDPL, SAMA CSF, NCA ECC, ISO/IEC 27001."
+lede: "AI writes the code. A compliance harness decides what counts as checked, what counts as passed and who has to agree, and keeps the proof."
 facts:
+  What: "AI software pipeline for regulated teams (banks, government)"
+  Core idea: "Compliance harness, a term I coined for AI-built software"
+  Frameworks: "UAE PDPL, SAMA CSF, Saudi NCA ECC-2:2024, ISO/IEC 27001:2022, GCC baseline"
+  Human control: "Plan approval always; security-sensitive changes always go to a person"
+  Evidence: "Hash-chained audit trail and a manifest of every file"
   Stack: "FastAPI, PostgreSQL, Redis, Next.js, TypeScript"
-  Control: "A person approves every change before it is applied"
-  Reliability: "Background jobs with safe retries and recovery after crashes or redeploys"
-  Records: "Append-only audit trail of every action and approval"
-  Access: "Role-based access and row-level security"
-  Compliance: "SOC 2, GDPR and ISO 27001 rule checks with PDF reports"
 links:
   - label: "Live site"
-    url: "https://orchideai.com"
+    url: "https://www.orchideai.com"
+  - label: "What is a compliance harness?"
+    url: "/writing/compliance-harness"
 ---
 
 ## What it is
 
-OrchideAI turns a project goal into a multi-step workflow that AI agents carry out: planning the work, doing each step and checking the result. Every change waits for a person's approval before it's applied, so the agents can be useful without being trusted blindly.
+Orchide is an independent project I'm building: an AI software pipeline for regulated teams such as banks and government. AI coding tools are fast, but they will report success on unfinished or unsafe code, and regulated teams have to prove which rule applied, who approved each change and what was actually checked.
 
-## What it takes to run for real
+## The compliance harness
 
-Agent demos work on a laptop. Running them for real means surviving restarts, retries and people working at the same time. OrchideAI runs its work as background jobs that retry without repeating work and pick up where they left off after a crash or redeploy, with live progress streamed to the browser. My two posts, *I almost fixed the exact thing keeping my agent alive* and *Two copies of my agent woke up owning the same task*, came out of this.
+While building Orchide I coined the term **compliance harness** for the layer that governs what the AI is allowed to ship. It puts code, not the model, in charge of what counts as checked, what counts as passed and who has to agree. In Orchide it works in seven layers:
 
-## Built for teams that have to answer for it
+1. **Rules come first.** The selected frameworks shape the plan and every build instruction.
+2. **Each endpoint gets obligations** by what it does, such as payments or personal data, and an endpoint with no label gets the strictest set.
+3. **Every file is checked as it is written**, and a file that was never checked is marked unchecked and checked again.
+4. **Results never round up.** A pass needs evidence down to the file and line, and a rule with no detector is shown as not evaluated, never green.
+5. **People decide what matters.** The plan needs approval, security-sensitive changes always go to a person, and accepting a failing rule is a recorded exception with an owner and an expiry date.
+6. **The plan stays the reference**, so a file is rebuilt when a plan change touches it.
+7. **The record can be verified**, through a hash-chained audit trail and a manifest of every file in the compliance package.
 
-Every action and approval goes into an append-only audit trail. Access is role-based, with row-level security in the database. Compliance rule checks for SOC 2, GDPR and ISO 27001 produce PDF reports a team can hand to an auditor.
+The result is software an auditor can trace from requirement to delivery. The full explanation, including what's in the compliance package and what it deliberately doesn't claim, is in [What is a compliance harness?](/writing/compliance-harness).
 
-## How it's built
+## Built to keep running
 
-A FastAPI backend on async PostgreSQL with connection pooling, tuned indexes and versioned migrations; Redis for live updates; a Next.js and TypeScript front end. Prompt changes are evaluated against synthetic test sets, regression suites run on pytest, and it's deployed on Railway and Vercel.
+Long AI pipelines have to survive restarts, retries and more than one worker. My two posts, *I almost fixed the exact thing keeping my agent alive* and *Two copies of my agent woke up owning the same task*, came out of making Orchide's pipeline reliable.
