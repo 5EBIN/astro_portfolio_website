@@ -24,7 +24,7 @@ Same maths. The last bits of the answer can still come out different.
 
 The deck walks the whole layer in order. As `forward()` runs, autograd builds a graph of every step. `.backward()` walks that graph in reverse, applying one local gradient per node. Then 24 small projections become one big matrix multiply, and RoPE adds word order by rotating Q and K while V passes straight through.
 
-I worked through the FlashAttention paper, RoFormer and the PyTorch docs, then turned my notes into 11 slides. Slide 4 runs the graph with real numbers, slide 8 shows the tiling, and the closing slides show why the bits shift.
+I worked through the FlashAttention paper, RoFormer and the PyTorch docs, then turned my notes into 11 slides. Slide 4 runs the graph with real numbers, slide 8 shows the tiling, and slide 9 shows why the bits shift.
 
 **[Read the slides (PDF, 11 pages) →](/writing/attention-from-code-to-silicon.pdf)**
 
