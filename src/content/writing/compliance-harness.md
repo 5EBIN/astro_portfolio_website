@@ -38,7 +38,7 @@ Regulated teams have to show which rule applied to each part of the system, who 
 
 ## The seven layers of a compliance harness
 
-**1. Requirements, rules, then the plan, all as code.** It starts from the requirements and the selected frameworks. The plan is made with both, and it pins down every endpoint, the database schema and the rest of the design. That plan and the framework controls are then written as rules in code (compliance as code), and every file has to follow them, so the code is built against them rather than only scanned for them afterwards.
+**1. Requirements, regulations, then the plan, all as code.** It starts from what the software must do and the regulations it must meet, such as UAE PDPL, SAMA's cyber security rules, Saudi NCA ECC and ISO/IEC 27001. Each regulation's requirements are written as rules in code: for example, "an endpoint that reads personal data must check the caller is allowed to" becomes a check that runs on the code. The plan is made from both, and it pins down every endpoint, the database schema and the rest of the design. The plan is then written as rules in code too, so every file has to follow the plan and the regulations, and the code is built against them rather than only scanned for them afterwards.
 
 **2. Each endpoint gets obligations.** Planning labels every endpoint by what it does, such as payments, reading personal data or admin. Code then maps those labels to the rules that apply. An endpoint with no label gets the strictest set, so a gap fails closed rather than open.
 
@@ -54,7 +54,7 @@ Regulated teams have to show which rule applied to each part of the system, who 
 
 ## What the compliance package contains
 
-- **COMPLIANCE_SUMMARY.pdf** gives the overview, with every selected framework, its results and what was not checked.
+- **COMPLIANCE_SUMMARY.pdf** gives the overview, with every selected regulation, its results and what was not checked.
 - **regulatory_checks.json** has every rule result per file, with its evidence.
 - **approval_chain.json** records who approved the plan and each file, and when.
 - **decisions.json** records every decision made along the way.
@@ -76,7 +76,7 @@ Regulated teams have to show which rule applied to each part of the system, who 
 
 ## Regulations as code
 
-OrchideAI writes both the plan (every endpoint, the database schema and the rest of the design) and each framework's controls as rules in code (compliance as code), and runs them against every file, with every pass pointing to the file and line that satisfies it. Today that covers UAE PDPL, the SAMA Cyber Security Framework, Saudi NCA ECC (ECC-2:2024) and ISO/IEC 27001:2022, plus a GCC baseline that is always on.
+OrchideAI writes both the plan (every endpoint, the database schema and the rest of the design) and each regulation's requirements as rules in code (compliance as code), and runs them against every file, with every pass pointing to the file and line that satisfies it. Today that covers UAE PDPL, the SAMA Cyber Security Framework, Saudi NCA ECC (ECC-2:2024) and ISO/IEC 27001:2022, plus a GCC baseline that is always on.
 
 ## What a compliance harness does not do
 
@@ -92,4 +92,4 @@ OrchideAI writes both the plan (every endpoint, the database schema and the rest
 
 **Does a compliance harness replace an auditor?** No. It produces the evidence an auditor needs, from requirement to delivered file, but the audit opinion stays with people.
 
-**Which regulations does OrchideAI's compliance harness cover?** UAE PDPL, the SAMA Cyber Security Framework, Saudi NCA ECC (ECC-2:2024) and ISO/IEC 27001:2022, with a GCC baseline always on. Each framework's controls are written as rules in code that run against every file.
+**Which regulations does OrchideAI's compliance harness cover?** UAE PDPL, the SAMA Cyber Security Framework, Saudi NCA ECC (ECC-2:2024) and ISO/IEC 27001:2022, with a GCC baseline always on. Each regulation's requirements are written as rules in code that run against every file.

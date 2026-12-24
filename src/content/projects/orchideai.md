@@ -35,7 +35,7 @@ OrchideAI is an independent project I'm building: an AI software pipeline for re
 
 While building OrchideAI I coined the term **compliance harness** for the layer that governs what the AI is allowed to ship. It puts code, not the model, in charge of what counts as checked, what counts as passed and who has to agree. In OrchideAI it works in seven layers:
 
-1. **Requirements, rules, then the plan, all as code.** It starts from the requirements and frameworks such as UAE PDPL, SAMA CSF, NCA ECC and ISO/IEC 27001. The plan made from them pins down every endpoint, the database schema and the rest of the design, and the plan and the framework controls are written as rules in code (compliance as code) that every file must follow.
+1. **Requirements, regulations, then the plan, all as code.** It starts from what the software must do and the regulations it must meet, such as UAE PDPL, SAMA's cyber security rules, Saudi NCA ECC and ISO/IEC 27001, with each regulation's requirements written as rules in code. The plan made from both pins down every endpoint, the database schema and the rest of the design, and it is written as rules in code too, so every file must follow the plan and the regulations.
 2. **Each endpoint gets obligations** by what it does, such as payments or personal data, and an endpoint with no label gets the strictest set.
 3. **Every file is checked as it is written**, and a file that was never checked is marked unchecked and checked again.
 4. **Results never round up.** A pass needs evidence down to the file and line, and a rule with no detector is shown as not evaluated, never green.
