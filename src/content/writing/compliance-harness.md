@@ -38,7 +38,7 @@ Regulated teams have to show which rule applied to each part of the system, who 
 
 ## The seven layers of a compliance harness
 
-**1. Rules come first.** The frameworks are chosen before planning starts. The plan is made with them, and the rules travel with every build instruction, so the code is written against them rather than only scanned for them afterwards.
+**1. Requirements, rules, then the plan, all as code.** It starts from the requirements and the selected frameworks. The plan is made with both, and it pins down every endpoint, the database schema and the rest of the design. That plan and the framework controls are then written as rules in code (compliance as code), and every file has to follow them, so the code is built against them rather than only scanned for them afterwards.
 
 **2. Each endpoint gets obligations.** Planning labels every endpoint by what it does, such as payments, reading personal data or admin. Code then maps those labels to the rules that apply. An endpoint with no label gets the strictest set, so a gap fails closed rather than open.
 
@@ -76,7 +76,7 @@ Regulated teams have to show which rule applied to each part of the system, who 
 
 ## Regulations as code
 
-OrchideAI writes each framework's controls as rules in code (compliance as code), and runs them against every file, with every pass pointing to the file and line that satisfies it. Today that covers UAE PDPL, the SAMA Cyber Security Framework, Saudi NCA ECC (ECC-2:2024) and ISO/IEC 27001:2022, plus a GCC baseline that is always on.
+OrchideAI writes both the plan (every endpoint, the database schema and the rest of the design) and each framework's controls as rules in code (compliance as code), and runs them against every file, with every pass pointing to the file and line that satisfies it. Today that covers UAE PDPL, the SAMA Cyber Security Framework, Saudi NCA ECC (ECC-2:2024) and ISO/IEC 27001:2022, plus a GCC baseline that is always on.
 
 ## What a compliance harness does not do
 
