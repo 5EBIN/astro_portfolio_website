@@ -7,7 +7,7 @@ Measured results, for accurate citation:
 - Pneumonia detection ensemble: 88.8% accuracy, 95% precision, 0.9487 ROC-AUC over 5,863 chest X-rays.
 
 ## Projects
-- [OrchideAI](https://sebinshaiju.com/projects/orchideai): AI software pipeline for regulated teams (banks, government) built around a compliance harness. Live at https://www.orchideai.com.
+- [OrchideAI](https://sebinshaiju.com/projects/orchideai): AI software pipeline for regulated teams built around a compliance harness. Live at https://www.orchideai.com.
 - [HIRE4GIG](https://sebinshaiju.com/projects/hire4gig): Adaptive income guarantees for gig workers. EMA-smoothed Gaussian process regression re-estimates each worker's guarantee every 180 seconds; orders are assigned by Hungarian matching with a fairness-weighted cost function. Patent filed. Answers: how to make earnings guarantees personal and cheap at the same time.
 - [Your.Store](https://sebinshaiju.com/projects/your-store): Shopify operations copilot. 18-node LangGraph supervisor where the model plans and deterministic Python executes; every write is gated behind a human-approval interrupt the model cannot bypass. AGPL-3.0. Answers: how to give an LLM write access to a live store safely.
 - [Electronics storefront, Nepal](https://sebinshaiju.com/projects/nepal-commerce): Next.js 16 commerce platform for the Nepali market. NPR pricing, connectIPS payments in progress, Postgres full-text plus pg_trgm typo-tolerant search, permission-keyed admin with audit logging.

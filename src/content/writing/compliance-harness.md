@@ -28,7 +28,7 @@ links:
 
 **A compliance harness is the layer around AI-generated software that sets the rules before any code is written, checks every file against them as it is built, sends the decisions that matter to a person, and keeps a record an auditor can verify.**
 
-I coined the term for AI-built software while building [OrchideAI](/projects/orchideai), an independent project of mine for regulated teams such as banks and government. A compliance harness is *harness engineering*, the practice of building the system around an AI model so that it writes code reliably, done compliance first: the rules shape the harness from the start, so it also proves which rule applied, who agreed and what was actually checked.
+I coined the term for AI-built software while building [OrchideAI](/projects/orchideai), an independent project of mine for regulated teams. A compliance harness is *harness engineering*, the practice of building the system around an AI model so that it writes code reliably, done compliance first: the rules shape the harness from the start, so it also proves which rule applied, who agreed and what was actually checked.
 
 ## Why AI-built software needs a compliance harness
 
