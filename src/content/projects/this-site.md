@@ -6,7 +6,7 @@ order: 8
 tags: ["fullstack"]
 metric: "n/a"
 summary: "Static, markdown-backed, edited from the browser. No database, because nothing here changes without me."
-stack: ["Astro", "Netlify"]
+stack: ["Astro", "Vercel"]
 hasPage: true
 seoTitle: "How this site is built · Sebin Shaiju"
 seoDescription: "A static Astro 7 site with markdown content collections, no database, and a build-time Satori + resvg pipeline that generates a real, matching social-share image for every project and post."
@@ -15,7 +15,7 @@ facts:
   Framework: "Astro 7, static output, no adapter"
   Content: "Markdown content collections, no database"
   OG images: "Generated at build time, Satori + resvg, one real card per page"
-  Host: "Netlify"
+  Host: "Vercel"
 ---
 
 ## What it is

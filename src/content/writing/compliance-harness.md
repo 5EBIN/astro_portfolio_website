@@ -20,7 +20,7 @@ links:
   "@type": "DefinedTerm",
   "name": "Compliance harness",
   "description": "The layer around AI-generated software that sets the rules before any code is written, checks every file against them as it is built, sends the decisions that matter to a person, and keeps a record an auditor can verify.",
-  "url": "https://sebinshaiju-portfolio.netlify.app/writing/compliance-harness",
+  "url": "https://sebinshaiju.com/writing/compliance-harness",
   "inDefinedTermSet": { "@type": "DefinedTermSet", "name": "Sebin Shaiju glossary" },
   "subjectOf": { "@type": "SoftwareApplication", "name": "Orchide", "url": "https://www.orchideai.com" }
 }

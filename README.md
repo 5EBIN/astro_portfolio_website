@@ -2,7 +2,7 @@
 
 Source for my personal site: a static Astro 7 build with a projects index, a writing section, and no database. Content is markdown, typed against a Zod schema, rendered to plain HTML at build time.
 
-Live at [sebinshaiju-portfolio.netlify.app](https://sebinshaiju-portfolio.netlify.app).
+Live at [sebinshaiju.com](https://sebinshaiju.com).
 
 ## Stack
 
@@ -11,7 +11,7 @@ Live at [sebinshaiju-portfolio.netlify.app](https://sebinshaiju-portfolio.netlif
 - **Plain CSS** (`src/styles/global.css`), no Tailwind, no CSS-in-JS
 - **Zero client JavaScript** except one vanilla filter script on `/projects`
 - **`@astrojs/sitemap`** for the sitemap
-- Hosted on **Netlify**
+- Hosted on **Vercel**
 
 ## Why it's built this way
 
