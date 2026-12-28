@@ -12,12 +12,13 @@ interface Props {
   title: string;
   description: string;
   canonical: string;
+  noindex?: boolean;
   ogType?: 'website' | 'article';
   ogImage?: string;
   here?: 'home' | 'projects' | 'writing';
 }
 
-const { title, description, canonical, ogType, ogImage, here } = Astro.props;
+const { title, description, canonical, ogType, ogImage, here, noindex } = Astro.props;
 ---
 
 <html lang="en">
@@ -28,6 +29,7 @@ const { title, description, canonical, ogType, ogImage, here } = Astro.props;
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <meta name="theme-color" content="#00594F" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  {noindex && <meta name="robots" content="noindex" />}
   <Seo title={title} description={description} canonical={canonical} ogType={ogType} ogImage={ogImage} />
   <Analytics />
   <slot name="head" />
