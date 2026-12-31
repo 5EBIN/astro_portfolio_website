@@ -37,6 +37,7 @@ const jsonLd = {
 >
   <Fragment slot="head">
     <script type="application/ld+json" set:html={safeJsonLd(jsonLd)} />
+    <script type="application/ld+json" set:html={safeJsonLd({ "@context": "https://schema.org", "@type": "WebSite", name: "Sebin Shaiju", alternateName: ["sebinshaiju.com", "Sebin Shaiju portfolio"], url: "https://sebinshaiju.com/" })} />
   </Fragment>
 
   <div class="wrap">
